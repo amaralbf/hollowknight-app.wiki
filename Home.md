@@ -11,6 +11,9 @@
 - add elements for access to the missing areas
   - Fungal Wastes
   - Forgotten Crossroads
+  - Royal Waterways
+  - Howling Cliffs
+  - Resting Grounds near Seer (?)
 - add CDash + Tram pass as an alternative way of accessing royal waterways
 - remove dash as a dependency for grub #6 above Cornifer (greenpath)
 - remove dash as a dependency for grub #7 (greenpath)
@@ -21,10 +24,20 @@
 - add pogo as a dependency for grubs 9 and 10
 - add wings as a dependency for grub 4
 - add claw as a dependency for fury of the fallen
+- add lifeblood core charm
+  - remove king's brand as a dependency for lifeblood heart
+  - add 14 lifeblood masks (15 with jony's blessing) as a dependency for lifeblood core
+- remove nail bouncing, Wings and CDash as a dependency for Weaversong. The only movement required is Claw
+- add phase 4 Grimmchild with a connection to NKG
+- remove DDive as a dependency for Arcane Egg #3 and Voidheart (the floor to the Birthplace opens by itself)
 
 ## Propositions for consideration (from Tony)
 
 - Add an element titled 'beginning' to connect pogos, old nail, Dirtmouth and King's Pass stuff
 - Add benches as elements
-- Mark some connections as dependent on geo and other currencies (such as essence), maybe with cost numbers. Might be useful for 0-geo runs and such, and also might create new dependencies (for example, getting to Hornet 1 requires either geo toll or a nail bounce)
+- Mark more connections as dependent on geo and other currencies (such as essence), maybe with cost numbers (like with grubfather). Might be useful for 0-geo runs and such, and also might create new dependencies (for example, getting to Hornet 1 requires either geo toll or a nail bounce)
+  - Hornet
+  - Peaks lantern access
+  - Shops: Sly, Salubra, Leg Eater
 - Make element titles or icons for vessel fragments, eggs etc. more descriptive
+- remove dreamnail as a dependency for Voidheart (redundant; Kingsoul already requires dreamnail)
