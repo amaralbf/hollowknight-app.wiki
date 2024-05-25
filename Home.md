@@ -9,6 +9,8 @@
   - add other dependencies for dark deepnest stuff
 - dependency for whispering root (fungal wastes #1) should be and OR(isma's tear, shade dash)
 - add elements for access to the missing areas
+  - Fungal Wastes
+  - Forgotten Crossroads
 - add CDash + Tram pass as an alternative way of accessing royal waterways
 - remove dash as a dependency for grub #6 above Cornifer (greenpath)
 - remove dash as a dependency for grub #7 (greenpath)
@@ -18,3 +20,4 @@
 - add tram pass as a dependency for grub #42
 - add pogo as a dependency for grubs 9 and 10
 - add wings as a dependency for grub 4
+- add claw as a dependency for fury of the fallen
