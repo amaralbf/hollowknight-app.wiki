@@ -30,6 +30,12 @@
 - remove nail bouncing, Wings and CDash as a dependency for Weaversong. The only movement required is Claw
 - add phase 4 Grimmchild with a connection to NKG
 - remove DDive as a dependency for Arcane Egg #3 and Voidheart (the floor to the Birthplace opens by itself)
+- remove lantern dependencies for Resting Grounds crypts items:
+  - Seal #9
+  - Grey Mourner
+  - Journal #10
+  - Grub #24
+  - Soul Eater
 
 ## Propositions for consideration (from Tony)
 
