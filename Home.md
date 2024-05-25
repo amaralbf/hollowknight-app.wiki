@@ -2,12 +2,26 @@
 
 ## Fixes
 
+- fix lantern connections:
+  - remove: 
+    - lantern requirement for royal waterways access
+    - lantern requirement for deepnest access
+    - Seal #9
+    - Grey Mourner
+    - Journal #10
+    - Grub #24
+    - Soul Eater
+  - strict requirements:
+    - No Eyes
+    - Crystal Peak toll access
+  - 'recommended' connections (dotted lines):
+    - Dark Deepnest:
+      - Grub #38
+      - Grub #39
+      - Galien
+      - Herrah
 - remove wings requirement for blue lake access from Forgotten Crossroads
-- remove lantern requirement for all of royal waterways
-- remove lantern requirement for deepnest
-  - grubs #38 and #39 require lantern because they're in dark deepnest
-  - add other dependencies for dark deepnest stuff
-- dependency for whispering root (fungal wastes #1) should be and OR(isma's tear, shade dash)
+- dependency for whispering root (fungal wastes #1) should be and OR (isma's tear, shade dash)
 - add elements for access to the missing areas
   - Fungal Wastes
   - Forgotten Crossroads
@@ -28,14 +42,9 @@
   - remove king's brand as a dependency for lifeblood heart
   - add 14 lifeblood masks (15 with jony's blessing) as a dependency for lifeblood core
 - remove nail bouncing, Wings and CDash as a dependency for Weaversong. The only movement required is Claw
+  - the current 'or' element that is connected with pogos, wings and CDash can be used for an element for weavers' secret seal of binding
 - add phase 4 Grimmchild with a connection to NKG
 - remove DDive as a dependency for Arcane Egg #3 and Voidheart (the floor to the Birthplace opens by itself)
-- remove lantern dependencies for Resting Grounds crypts items:
-  - Seal #9
-  - Grey Mourner
-  - Journal #10
-  - Grub #24
-  - Soul Eater
 
 ## Propositions for consideration (from Tony)
 
