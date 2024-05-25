@@ -4,8 +4,9 @@
 
 - remove wings requirement for blue lake access from Forgotten Crossroads
 - remove lantern requirement for all of royal waterways
-- remove lantern requirement for all of deepnest
+- remove lantern requirement for deepnest
   - grubs #38 and #39 require lantern because they're in dark deepnest
+  - add other dependencies for dark deepnest stuff
 - dependency for whispering root (fungal wastes #1) should be and OR(isma's tear, shade dash)
 - add elements for access to the missing areas
 - add CDash + Tram pass as an alternative way of accessing royal waterways
