@@ -63,6 +63,10 @@
   - Greenpath - (Vengefly King - Save Zote) OR (Fungal Wastes - Claw - Leave Zote)
   - Pure Nail - (Strike Nailsmith - Purity) OR (Spare Nailsmith - Happy Couple)
   - Voidheart - Sealed Siblings OR Dream No More
+- Remove nail bouncing, wings and CDash as dependencies for Queen's Gardens access. There are only 3 ways:
+  - Isma's Tear from Canyon
+  - Shade Cloak from Canyon
+  - Deepnest (lantern recommended)
 
 ## Propositions for consideration (from Tony)
 
