@@ -19,7 +19,19 @@
       - Grub #38
       - Grub #39
       - Galien
-      - Herrah
+      - Whispering Root
+      - Rancid Eggs #9, #10, #11
+      - Weaversong
+      - Beast's Den Hallownest Seal (#15)
+      - Brumm's Flame
+      - Distant Village Stag
+      - Queen's Gardens access
+      - Herrah the Beast
+    - Resting Grounds/Dreamnail
+    - DDark
+    - Grub #23
+    - Mask Shard #10 (already done)
+    - Joni's Blessing
 - remove wings requirement for blue lake access from Forgotten Crossroads
 - dependency for whispering root (fungal wastes #1) should be and OR (isma's tear, shade dash)
 - add elements for access to the missing areas
@@ -27,12 +39,13 @@
   - Forgotten Crossroads
   - Royal Waterways
   - Howling Cliffs
-  - Resting Grounds near Seer (?)
+  - Resting Grounds
 - add CDash + Tram pass as an alternative way of accessing royal waterways
 - remove dash as a dependency for grub #6 above Cornifer (greenpath)
 - remove dash as a dependency for grub #7 (greenpath)
 - change the dependency for grub #33 (queen's gardens) to CDash only
 - add DDive as a dependency for grub #23
+- remove OR element for grub #23, instead add a dependency on CDash (wings OR CDash connection is redundant) and a 'recommended' connection to lantern (see above)
 - remove pogo as a dependency for grub #26
 - add tram pass as a dependency for grub #42
 - add pogo as a dependency for grubs 9 and 10
@@ -45,6 +58,11 @@
   - the current 'or' element that is connected with pogos, wings and CDash can be used for an element for weavers' secret seal of binding
 - add phase 4 Grimmchild with a connection to NKG
 - remove DDive as a dependency for Arcane Egg #3 and Voidheart (the floor to the Birthplace opens by itself)
+- add OR elements for certain quests and endings:
+  - Brumm's flame - NKG OR Banishment
+  - Greenpath - (Vengefly King - Save Zote) OR (Fungal Wastes - Claw - Leave Zote)
+  - Pure Nail - (Strike Nailsmith - Purity) OR (Spare Nailsmith - Happy Couple)
+  - Voidheart - Sealed Siblings OR Dream No More
 
 ## Propositions for consideration (from Tony)
 
@@ -56,3 +74,4 @@
   - Shops: Sly, Salubra, Leg Eater
 - Make element titles or icons for vessel fragments, eggs etc. more descriptive
 - remove dreamnail as a dependency for Voidheart (redundant; Kingsoul already requires dreamnail)
+- Create a special connection for Voidheart blocking the Hollow Knight ending
