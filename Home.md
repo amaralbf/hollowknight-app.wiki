@@ -21,3 +21,10 @@
 - add pogo as a dependency for grubs 9 and 10
 - add wings as a dependency for grub 4
 - add claw as a dependency for fury of the fallen
+
+## Propositions for consideration (from Tony)
+
+- Add an element titled 'beginning' to connect pogos, old nail, Dirtmouth and King's Pass stuff
+- Add benches as elements
+- Mark some connections as dependent on geo and other currencies (such as essence), maybe with cost numbers. Might be useful for 0-geo runs and such, and also might create new dependencies (for example, getting to Hornet 1 requires either geo toll or a nail bounce)
+- Make element titles or icons for vessel fragments, eggs etc. more descriptive
