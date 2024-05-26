@@ -72,6 +72,7 @@
 - Remove Claw dependency for HSeal #7 (Fog Canyon near Wraiths); add a connection with Fog Canyon
 - Remove Wings and CDash as dependencies for East Fog Canyon (CDash from Crossroads is considered an unintended skip; 3 valid ways require either Ismas or Shade Dash)
 - Remove Wings as a dependency for HSeal #17 (Queen's Gardens)
+- Change dependency for Dirtmouth Stag Station to any Stag Station (except Stag Nest until skips are considered)
 
 ## Propositions for consideration (from Tony)
 
