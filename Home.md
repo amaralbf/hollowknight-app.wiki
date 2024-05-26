@@ -67,6 +67,7 @@
   - Isma's Tear from Canyon
   - Shade Cloak from Canyon
   - Deepnest (lantern recommended)
+- Fix Hallownest Seal numeration (currently there's two #1's: Forgotten Crossroads and Grubfather)
 
 ## Propositions for consideration (from Tony)
 
