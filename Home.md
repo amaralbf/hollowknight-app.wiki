@@ -77,6 +77,18 @@
 - Add an OR dependency for Journal #11 (Basin): Nail bouncing OR CDash
 - Add Claw as a dependency for Idol #3 (Spirits' Glade)
 - Add a negative connection (same as Voidheart for Hollow Knight Ending) between Lifeblood Core and Arcane Egg #1 (getting this charm first precludes getting this egg)
+- Add any ending as a dependency for Steel Soul mode
+- Add the free Rancid Egg from Tuk and add Defender's Crest and Tuk as a dependency for it
+  - Better to just consider this egg the same as #1, so it should have an OR between Steel Soul and Defender's Crest
+  - Alternatively, consider them as two separate eggs and add a negative connection between the crest one and Steel Soul mode (currently there's no Egg #2)
+- Add Claw as a dependency for eggs #7 and #8 and Crystal Peak as a dependency for egg #7
+- Add Wings OR Nail Bouncing as a dependency for Egg #13 and Great Slash (there's a spot in Path of Sheo that requires you to drop a CDash and pogo a Duranda or use Wings)
+- Remove the 'Wings OR CDash' for Egg #16 (this egg requires only dash and claw)
+- Add a negative connection between Steel Soul mode and Jiji (playing on Steel Soul precludes meeting Jiji)
+- Add CDash as a dependency for Simple Key #3 (Basin)
+- Add Use Simple Key as a dependency for Godseeker and Godtuner
+- Add Godhome stuff (pantheons, boss dependencies)
+- Mark Salubra's Blessing connection with 40 charms requirement
 
 ## Propositions for consideration (from Tony)
 
@@ -89,3 +101,6 @@
 - Make element titles or icons for vessel fragments, eggs etc. more descriptive
 - remove dreamnail as a dependency for Voidheart (redundant; Kingsoul already requires dreamnail)
 - Create a special connection for Voidheart blocking the Hollow Knight ending
+- Add other nail upgrades (though I have no idea how to deal with Pale Ore connections, so maybe leave it as it is)
+- Add area maps as elements
+- Add Hunter's Mark (somehow lol) as an element. Maybe add dependencies with every location and unique Hunter Notes (Garpede, Goam)
