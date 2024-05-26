@@ -40,6 +40,7 @@
   - Royal Waterways
   - Howling Cliffs
   - Resting Grounds
+  - Abyss (?)
 - add CDash + Tram pass as an alternative way of accessing royal waterways
 - remove dash as a dependency for grub #6 above Cornifer (greenpath)
 - remove dash as a dependency for grub #7 (greenpath)
@@ -73,6 +74,9 @@
 - Remove Wings and CDash as dependencies for East Fog Canyon (CDash from Crossroads is considered an unintended skip; 3 valid ways require either Ismas or Shade Dash)
 - Remove Wings as a dependency for HSeal #17 (Queen's Gardens)
 - Change dependency for Dirtmouth Stag Station to any Stag Station (except Stag Nest until skips are considered)
+- Add an OR dependency for Journal #11 (Basin): Nail bouncing OR CDash
+- Add Claw as a dependency for Idol #3 (Spirits' Glade)
+- Add a negative connection (same as Voidheart for Hollow Knight Ending) between Lifeblood Core and Arcane Egg #1 (getting this charm first precludes getting this egg)
 
 ## Propositions for consideration (from Tony)
 
