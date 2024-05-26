@@ -68,6 +68,10 @@
   - Shade Cloak from Canyon
   - Deepnest (lantern recommended)
 - Fix Hallownest Seal numeration (currently there's two #1's: Forgotten Crossroads and Grubfather and no #2)
+- Add Greenpath connection for HSeal #3
+- Remove Claw dependency for HSeal #7 (Fog Canyon near Wraiths); add a connection with Fog Canyon
+- Remove Wings and CDash as dependencies for East Fog Canyon (CDash from Crossroads is considered an unintended skip; 3 valid ways require either Ismas or Shade Dash)
+- Remove Wings as a dependency for HSeal #17 (Queen's Gardens)
 
 ## Propositions for consideration (from Tony)
 
