@@ -32,7 +32,7 @@
     - Grub #23
     - Mask Shard #10 (already done)
     - Joni's Blessing
-- remove wings requirement for blue lake access from Forgotten Crossroads
+- remove wings requirement for blue lake access from Forgotten Crossroads (in other words, remove wings as a dependency for Resting Grounds/Dream nail)
 - dependency for whispering root (fungal wastes #1) should be and OR (isma's tear, shade dash)
 - add elements for access to the missing areas
   - Fungal Wastes
@@ -117,6 +117,7 @@
 - Add Claw as a dependency for Spirits Glade Whispering Root
 - Add Royal Waterways/Ancient Basin Whispering Root as an element (!)
 - Add Leg Eater as an element
+- Change 'Dream Gate' to 'Dreamgate'
 
 ## Propositions for consideration (from Tony)
 
@@ -138,3 +139,5 @@
   - Same for Waterways/Basin Whispering Root
 - Change Fungal Wastes Whispering Roots' names (instead of numbers use locations: Fog Canyon, Mantis Village)
 - Add Cloth's and Tiso's quests
+- Remove that one CDash/Wings OR element for DDark (see above)
+- Add missing achievements
