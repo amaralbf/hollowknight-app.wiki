@@ -44,6 +44,7 @@
   - Infected Crossroads
   - Dirtmouth (?)
   - King's Pass (?)
+  - Fog Canyon proper
 - add CDash + Tram pass as an alternative way of accessing royal waterways
 - remove dash as a dependency for grub #6 above Cornifer (greenpath)
 - remove dash as a dependency for grub #7 (greenpath)
@@ -106,6 +107,7 @@
   - Remove Wings as a dependency
   - Add DDive as a dependency (the path through crypts)
 - Find a way to fix NKG dependencies: there are 4 flames, but only 3 of them are required for this fight. Maybe a special element titled something like 'any 3' or something?
+  - Same for Pale Ore, but that one might be more tricky
 - Add Dreamnail as a dependency for Whispering Roots:
   - City of Tears
   - Fungal Wastes #1 (Fog Canyon)
@@ -114,6 +116,7 @@
   - The Hive
 - Add Claw as a dependency for Spirits Glade Whispering Root
 - Add Royal Waterways/Ancient Basin Whispering Root as an element (!)
+- Add Leg Eater as an element
 
 ## Propositions for consideration (from Tony)
 
@@ -134,3 +137,4 @@
 - Replace Ancient Basin dependency for Grimmkin Nightmare and Journal #11 with the OR dependency that connects to the Ancient Basin itself (it's questionable whether or not the broken lift and the ruined bridge count as Basin rooms)
   - Same for Waterways/Basin Whispering Root
 - Change Fungal Wastes Whispering Roots' names (instead of numbers use locations: Fog Canyon, Mantis Village)
+- Add Cloth's and Tiso's quests
