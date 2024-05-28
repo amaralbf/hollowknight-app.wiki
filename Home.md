@@ -39,8 +39,11 @@
   - Forgotten Crossroads
   - Royal Waterways
   - Howling Cliffs
-  - Resting Grounds
+  - Resting Grounds (probably should split this one as lower and upper)
   - Abyss (?)
+  - Infected Crossroads
+  - Dirtmouth (?)
+  - King's Pass (?)
 - add CDash + Tram pass as an alternative way of accessing royal waterways
 - remove dash as a dependency for grub #6 above Cornifer (greenpath)
 - remove dash as a dependency for grub #7 (greenpath)
@@ -73,7 +76,7 @@
 - Remove Claw dependency for HSeal #7 (Fog Canyon near Wraiths); add a connection with Fog Canyon
 - Remove Wings and CDash as dependencies for East Fog Canyon (CDash from Crossroads is considered an unintended skip; 3 valid ways require either Ismas or Shade Dash)
 - Remove Wings as a dependency for HSeal #17 (Queen's Gardens)
-- Change dependency for Dirtmouth Stag Station to any Stag Station (except Stag Nest until skips are considered)
+- Change dependency for Dirtmouth Stag Station to any Stag Station (except Stag Nest until skips are considered) (<-- Note from Tony: getting Dirtmouth station from Stag Nest is impossible since there's no bell at stag nest, so even with skips stag nest is an exception.)
 - Add an OR dependency for Journal #11 (Basin): Nail bouncing OR CDash
 - Add Claw as a dependency for Idol #3 (Spirits' Glade)
 - Add a negative connection (same as Voidheart for Hollow Knight Ending) between Lifeblood Core and Arcane Egg #1 (getting this charm first precludes getting this egg)
@@ -89,6 +92,28 @@
 - Add Use Simple Key as a dependency for Godseeker and Godtuner
 - Add Godhome stuff (pantheons, boss dependencies)
 - Mark Salubra's Blessing connection with 40 charms requirement
+- Add Fungal Wastes as a dependency for Mask Shard #12 (Deepnest/Fungal Core)
+- Add nail bouncing OR Isma's Tear as a dependency for Vessel Fragment #3 (Greenpath) in addition to Claw
+- Add Stag Nest as a dependency for Vessel Fragment #7 and remove other stations as dependencies for it
+- Add Bretta's House as a dependency for GPZ or remove Bretta's House as an element
+- Add Resting Grounds (or Blue Lake) and East City OR Dreamnail+DDive as a dependency for rescuing Sly and Salubra (make it an OR with Gruz Mother, since GM can be skipped by entering Salubra from the other side)
+- Add East City as a dependency for City proper (should be an OR with City Crest)
+- Add the second Soul Warrior with connections with Elegant Key and Shade Soul
+  - Might also be interesting to add Soul Warriors in Colosseum
+- Remove Marmu as a dependency for QG Stag Station
+- Remove the OR element between Wings and Claw connected to Nosk (and other things), leave tose dependencied connected to just CDash (CDash is needed to get wings, so it's redundant)
+- Fix the OR element that is a dependency for Resting Grounds Grimmkin Master:
+  - Remove Wings as a dependency
+  - Add DDive as a dependency (the path through crypts)
+- Find a way to fix NKG dependencies: there are 4 flames, but only 3 of them are required for this fight. Maybe a special element titled something like 'any 3' or something?
+- Add Dreamnail as a dependency for Whispering Roots:
+  - City of Tears
+  - Fungal Wastes #1 (Fog Canyon)
+  - Greenpath
+  - Queen's Gardens
+  - The Hive
+- Add Claw as a dependency for Spirits Glade Whispering Root
+- Add Royal Waterways/Ancient Basin Whispering Root as an element (!)
 
 ## Propositions for consideration (from Tony)
 
@@ -99,8 +124,13 @@
   - Peaks lantern access
   - Shops: Sly, Salubra, Leg Eater
 - Make element titles or icons for vessel fragments, eggs etc. more descriptive
-- remove dreamnail as a dependency for Voidheart (redundant; Kingsoul already requires dreamnail)
+- remove dreamnail as a dependency for Voidheart and Dream No More (redundant; Kingsoul already requires dreamnail. On the other hand, it might be useful to leave this information there to let users know at witch points the dreamnail must be used. Probably should just change it for dotted lines.)
 - Create a special connection for Voidheart blocking the Hollow Knight ending
 - Add other nail upgrades (though I have no idea how to deal with Pale Ore connections, so maybe leave it as it is)
 - Add area maps as elements
 - Add Hunter's Mark (somehow lol) as an element. Maybe add dependencies with every location and unique Hunter Notes (Garpede, Goam)
+- Add Menderbug
+- Remove Greenpath as a dependency for Grimmkin Novice (redundant: can't start grimm's quest without visiting greenpath)
+- Replace Ancient Basin dependency for Grimmkin Nightmare and Journal #11 with the OR dependency that connects to the Ancient Basin itself (it's questionable whether or not the broken lift and the ruined bridge count as Basin rooms)
+  - Same for Waterways/Basin Whispering Root
+- Change Fungal Wastes Whispering Roots' names (instead of numbers use locations: Fog Canyon, Mantis Village)
