@@ -106,8 +106,6 @@
 - Fix the OR element that is a dependency for Resting Grounds Grimmkin Master:
   - Remove Wings as a dependency
   - Add DDive as a dependency (the path through crypts)
-- Find a way to fix NKG dependencies: there are 4 flames, but only 3 of them are required for this fight. Maybe a special element titled something like 'any 3' or something?
-  - Same for Pale Ore, but that one might be more tricky
 - Add Dreamnail as a dependency for Whispering Roots:
   - City of Tears
   - Fungal Wastes #1 (Fog Canyon)
@@ -141,3 +139,5 @@
 - Add Cloth's and Tiso's quests
 - Remove that one CDash/Wings OR element for DDark (see above)
 - Add missing achievements
+- Find a way to fix NKG dependencies: there are 4 flames, but only 3 of them are required for this fight. Maybe a special element titled something like 'any 3' or something?
+  - Same for Pale Ore, but that one might be more tricky
