@@ -48,10 +48,10 @@
 - add CDash + Tram pass as an alternative way of accessing royal waterways
 - remove dash as a dependency for grub #6 above Cornifer (greenpath)
 - remove dash as a dependency for grub #7 (greenpath)
-- change the dependency for grub #33 (queen's gardens) to CDash only
+- change the dependency for grub #33 (queen's gardens) to CDash only (safe for maybe nail-bouncing)
 - add DDive as a dependency for grub #23
 - remove OR element for grub #23, instead add a dependency on CDash (wings OR CDash connection is redundant) and a 'recommended' connection to lantern (see above)
-- remove pogo as a dependency for grub #26
+- remove pogo and CDash as a dependency for grub #26. Should be Wings OR Ismas.
 - add tram pass as a dependency for grub #42
 - add pogo as a dependency for grubs 9 and 10
 - add wings as a dependency for grub 4
@@ -117,6 +117,10 @@
 - Add Leg Eater as an element
 - Change 'Dream Gate' to 'Dreamgate'
 - City of Tears (probably a good idea to name it West City, or main City, or something like that) should also have a connection with east City (since you can enter the western part from the eastern one). Should be 'City crest OR East City'
+- Royal Waterways requirement for Ancient Basin should include having CDash (since you can't access Basin from Waterways without going throgh the broken lift tunnel)
+- Remove CDash as a requirement for Queen's Gardens. Color the Wings connection the same as Pogo (it should be: Shade dash OR Ismas OR (Deepnest AND Lantern recommended AND (Pogo OR Wings)))
+- Add new OR element as a requirement for Deepnest access (in addition to Claw): Mantis Lords OR Nail-bouncing (because purple shrooms) OR Wings (because Fungal Core) OR Queen's Gardens
+- Remove Wings as a requirement for Eastern Fog Canyon
 
 ## Propositions for consideration (from Tony)
 
@@ -142,3 +146,4 @@
 - Add missing achievements
 - Find a way to fix NKG dependencies: there are 4 flames, but only 3 of them are required for this fight. Maybe a special element titled something like 'any 3' or something?
   - Same for Pale Ore, but that one might be more tricky
+- Remove CDash as a requirement for Eastern Fog Canyon (that should probably be considered a skip)
