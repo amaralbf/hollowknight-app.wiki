@@ -3,14 +3,6 @@
 ## Fixes
 
 - fix lantern connections:
-  - remove: 
-    - lantern requirement for royal waterways access
-    - lantern requirement for deepnest access
-    - Seal #9
-    - Grey Mourner
-    - Journal #10
-    - Grub #24
-    - Soul Eater
   - strict requirements:
     - No Eyes
     - Crystal Peak toll access
@@ -147,3 +139,16 @@
 - Find a way to fix NKG dependencies: there are 4 flames, but only 3 of them are required for this fight. Maybe a special element titled something like 'any 3' or something?
   - Same for Pale Ore, but that one might be more tricky
 - Remove CDash as a requirement for Eastern Fog Canyon (that should probably be considered a skip)
+
+
+## Waiting for validation
+
+- fix lantern connections:
+  - remove: 
+    - lantern requirement for royal waterways access
+    - lantern requirement for deepnest access
+    - Seal #9
+    - Grey Mourner
+    - Journal #10
+    - Grub #24
+    - Soul Eater
