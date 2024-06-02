@@ -22,7 +22,6 @@
 - add tram pass as a dependency for grub #42
 - add pogo as a dependency for grubs 9 and 10
 - add wings as a dependency for grub 4
-- add claw as a dependency for fury of the fallen
 - add lifeblood core charm
   - remove king's brand as a dependency for lifeblood heart
   - add 14 lifeblood masks (15 with jony's blessing) as a dependency for lifeblood core
@@ -122,6 +121,7 @@
 - dependency for whispering root (fungal wastes #1) should be and OR (isma's tear, shade dash)
 - add elements for access to the missing areas
   - King's Pass
+- add claw as a dependency for fury of the fallen
 
 ### Validated
 
