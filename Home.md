@@ -3,27 +3,8 @@
 ## Fixes
 
 - fix lantern connections:
-  - strict requirements:
-    - No Eyes
-    - Crystal Peak toll access
   - 'recommended' connections (dotted lines):
-    - Dark Deepnest:
-      - Grub #38
-      - Grub #39
-      - Galien
-      - Whispering Root
-      - Rancid Eggs #9, #10, #11
-      - Weaversong
-      - Beast's Den Hallownest Seal (#15)
-      - Brumm's Flame
-      - Distant Village Stag
-      - Queen's Gardens access
-      - Herrah the Beast
     - Resting Grounds/Dreamnail
-    - DDark
-    - Grub #23
-    - Mask Shard #10 (already done)
-    - Joni's Blessing
 - remove wings requirement for blue lake access from Forgotten Crossroads (in other words, remove wings as a dependency for Resting Grounds/Dream nail)
 - dependency for whispering root (fungal wastes #1) should be and OR (isma's tear, shade dash)
 - add elements for access to the missing areas
@@ -152,3 +133,23 @@
     - Journal #10
     - Grub #24
     - Soul Eater
+  - strict requirements:
+    - No Eyes
+    - Crystal Peak toll access
+  - 'recommended' connections (dotted lines):
+    - Dark Deepnest:
+      - Grub #38
+      - Grub #39
+      - Galien
+      - Whispering Root
+      - Rancid Eggs #9, #10, #11
+      - Weaversong
+      - Beast's Den Hallownest Seal (#15)
+      - Brumm's Flame
+      - Distant Village Stag
+      - Queen's Gardens access
+      - Herrah the Beast
+    - DDark
+    - Grub #23
+    - Mask Shard #10 (already done)
+    - Joni's Blessing
