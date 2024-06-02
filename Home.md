@@ -2,9 +2,6 @@
 
 ## Fixes
 
-- fix lantern connections:
-  - 'recommended' connections (dotted lines):
-    - Resting Grounds/Dreamnail
 - remove wings requirement for blue lake access from Forgotten Crossroads (in other words, remove wings as a dependency for Resting Grounds/Dream nail)
 - dependency for whispering root (fungal wastes #1) should be and OR (isma's tear, shade dash)
 - add elements for access to the missing areas
@@ -124,7 +121,7 @@
 
 ## Waiting for validation
 
-- fix lantern connections:
+- <s>fix lantern connections:
   - remove: 
     - lantern requirement for royal waterways access
     - lantern requirement for deepnest access
@@ -152,4 +149,4 @@
     - DDark
     - Grub #23
     - Mask Shard #10 (already done)
-    - Joni's Blessing
+    - Joni's Blessing </s>
