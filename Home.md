@@ -4,13 +4,11 @@
 
 - add elements for access to the missing areas
   - Fungal Wastes
-  - Forgotten Crossroads
   - Royal Waterways
   - Howling Cliffs
   - Resting Grounds (probably should split this one as lower and upper)
   - Abyss (?)
   - Infected Crossroads
-  - Dirtmouth (?)
   - Fog Canyon proper
 - add CDash + Tram pass as an alternative way of accessing royal waterways
 - remove dash as a dependency for grub #6 above Cornifer (greenpath)
@@ -121,6 +119,8 @@
 - dependency for whispering root (fungal wastes #1) should be and OR (isma's tear, shade dash)
 - add elements for access to the missing areas
   - King's Pass
+  - Forgotten Crossroads
+  - Dirtmouth
 - add claw as a dependency for fury of the fallen
 
 ### Validated
