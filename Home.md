@@ -122,6 +122,7 @@
 
 - remove wings requirement for blue lake access from Forgotten Crossroads (in other words, remove wings as a dependency for Resting Grounds/Dream nail)
 
+### Validated
 
 - <s>fix lantern connections:
   - remove: 
