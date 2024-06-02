@@ -2,7 +2,6 @@
 
 ## Fixes
 
-- dependency for whispering root (fungal wastes #1) should be and OR (isma's tear, shade dash)
 - add elements for access to the missing areas
   - Fungal Wastes
   - Forgotten Crossroads
@@ -121,6 +120,7 @@
 ## Waiting for validation
 
 - remove wings requirement for blue lake access from Forgotten Crossroads (in other words, remove wings as a dependency for Resting Grounds/Dream nail)
+- dependency for whispering root (fungal wastes #1) should be and OR (isma's tear, shade dash)
 
 ### Validated
 
