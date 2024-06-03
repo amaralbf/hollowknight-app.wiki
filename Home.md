@@ -3,7 +3,6 @@
 ## Fixes
 
 - add elements for access to the missing areas
-  - Fungal Wastes
   - Royal Waterways
   - Howling Cliffs
   - Resting Grounds (probably should split this one as lower and upper)
@@ -76,7 +75,6 @@
   - The Hive
 - Add Claw as a dependency for Spirits Glade Whispering Root
 - Add Royal Waterways/Ancient Basin Whispering Root as an element (!)
-- Add Leg Eater as an element
 - Change 'Dream Gate' to 'Dreamgate'
 - City of Tears (probably a good idea to name it West City, or main City, or something like that) should also have a connection with east City (since you can enter the western part from the eastern one). Should be 'City crest OR East City'
 - Royal Waterways requirement for Ancient Basin should include having CDash (since you can't access Basin from Waterways without going throgh the broken lift tunnel)
@@ -120,8 +118,10 @@
   - Forgotten Crossroads
   - Dirtmouth
   - Fog Canyon proper
+  - Fungal Wastes
 - add claw as a dependency for fury of the fallen
 - Remove Claw dependency for HSeal #7 (Fog Canyon near Wraiths); add a connection with Fog Canyon
+- Add Leg Eater as an element
 
 ### Validated
 
