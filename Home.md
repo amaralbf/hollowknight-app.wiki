@@ -9,7 +9,6 @@
   - Resting Grounds (probably should split this one as lower and upper)
   - Abyss (?)
   - Infected Crossroads
-  - Fog Canyon proper
 - add CDash + Tram pass as an alternative way of accessing royal waterways
 - remove dash as a dependency for grub #6 above Cornifer (greenpath)
 - remove dash as a dependency for grub #7 (greenpath)
@@ -38,7 +37,6 @@
   - Deepnest (lantern recommended)
 - Fix Hallownest Seal numeration (currently there's two #1's: Forgotten Crossroads and Grubfather and no #2)
 - Add Greenpath connection for HSeal #3
-- Remove Claw dependency for HSeal #7 (Fog Canyon near Wraiths); add a connection with Fog Canyon
 - Remove Wings and CDash as dependencies for East Fog Canyon (CDash from Crossroads is considered an unintended skip; 3 valid ways require either Ismas or Shade Dash)
 - Remove Wings as a dependency for HSeal #17 (Queen's Gardens)
 - Change dependency for Dirtmouth Stag Station to any Stag Station (except Stag Nest until skips are considered) (<-- Note from Tony: getting Dirtmouth station from Stag Nest is impossible since there's no bell at stag nest, so even with skips stag nest is an exception.)
@@ -121,7 +119,9 @@
   - King's Pass
   - Forgotten Crossroads
   - Dirtmouth
+  - Fog Canyon proper
 - add claw as a dependency for fury of the fallen
+- Remove Claw dependency for HSeal #7 (Fog Canyon near Wraiths); add a connection with Fog Canyon
 
 ### Validated
 
