@@ -2,25 +2,8 @@
 
 ## Fixes
 
-- add elements for access to the missing areas
-  - Royal Waterways
-  - Howling Cliffs
-  - Resting Grounds (probably should split this one as lower and upper)
-  - Abyss (?)
-  - Infected Crossroads
-- add CDash + Tram pass as an alternative way of accessing royal waterways
-- remove dash as a dependency for grub #6 above Cornifer (greenpath)
-- remove dash as a dependency for grub #7 (greenpath)
 - change the dependency for grub #33 (queen's gardens) to CDash only (safe for maybe nail-bouncing)
-- add DDive as a dependency for grub #23
-- remove OR element for grub #23, instead add a dependency on CDash (wings OR CDash connection is redundant) and a 'recommended' connection to lantern (see above)
 - remove pogo and CDash as a dependency for grub #26. Should be Wings OR Ismas.
-- add tram pass as a dependency for grub #42
-- add pogo as a dependency for grubs 9 and 10
-- add wings as a dependency for grub 4
-- add lifeblood core charm
-  - remove king's brand as a dependency for lifeblood heart
-  - add 14 lifeblood masks (15 with jony's blessing) as a dependency for lifeblood core
 - remove nail bouncing, Wings and CDash as a dependency for Weaversong. The only movement required is Claw
   - the current 'or' element that is connected with pogos, wings and CDash can be used for an element for weavers' secret seal of binding
 - add phase 4 Grimmchild with a connection to NKG
@@ -119,9 +102,25 @@
   - Dirtmouth
   - Fog Canyon proper
   - Fungal Wastes
+  - Royal Waterways
+  - Howling Cliffs
+  - Resting Grounds (probably should split this one as lower and upper)
+  - Abyss (?)
+  - Infected Crossroads
 - add claw as a dependency for fury of the fallen
 - Remove Claw dependency for HSeal #7 (Fog Canyon near Wraiths); add a connection with Fog Canyon
 - Add Leg Eater as an element
+- add CDash + Tram pass as an alternative way of accessing royal waterways
+- remove dash as a dependency for grub #6 above Cornifer (greenpath)
+- remove dash as a dependency for grub #7 (greenpath)
+- add DDive as a dependency for grub #23
+- remove OR element for grub #23, instead add a dependency on CDash (wings OR CDash connection is redundant) and a 'recommended' connection to lantern (see above)
+- add tram pass as a dependency for grub #42
+- add pogo as a dependency for grubs 9 and 10
+- add wings as a dependency for grub 4
+- add lifeblood core charm
+  - remove king's brand as a dependency for lifeblood heart
+  - add 14 lifeblood masks (15 with jony's blessing) as a dependency for lifeblood core
 
 ### Validated
 
