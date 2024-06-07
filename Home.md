@@ -91,11 +91,11 @@
   - Same for Pale Ore, but that one might be more tricky
 - Remove CDash as a requirement for Eastern Fog Canyon (that should probably be considered a skip)
 
-
 ## Waiting for validation
 
 - remove wings requirement for blue lake access from Forgotten Crossroads (in other words, remove wings as a dependency for Resting Grounds/Dream nail)
 - dependency for whispering root (fungal wastes #1) should be and OR (isma's tear, shade dash)
+  - FIX: Add Dreamnail as a requirement
 - add elements for access to the missing areas
   - King's Pass
   - Forgotten Crossroads
@@ -107,20 +107,12 @@
   - Resting Grounds (probably should split this one as lower and upper)
   - Abyss (?)
   - Infected Crossroads
-- add claw as a dependency for fury of the fallen
-- Remove Claw dependency for HSeal #7 (Fog Canyon near Wraiths); add a connection with Fog Canyon
-- Add Leg Eater as an element
 - add CDash + Tram pass as an alternative way of accessing royal waterways
-- remove dash as a dependency for grub #6 above Cornifer (greenpath)
-- remove dash as a dependency for grub #7 (greenpath)
-- add DDive as a dependency for grub #23
-- remove OR element for grub #23, instead add a dependency on CDash (wings OR CDash connection is redundant) and a 'recommended' connection to lantern (see above)
-- add tram pass as a dependency for grub #42
-- add pogo as a dependency for grubs 9 and 10
+- add pogo as a dependency for grubs 9 <s>and 10</s>
+  - FIX: for grub 9, create an OR element: It should be pogo OR CDash (in addition to dash)
 - add wings as a dependency for grub 4
-- add lifeblood core charm
-  - remove king's brand as a dependency for lifeblood heart
-  - add 14 lifeblood masks (15 with jony's blessing) as a dependency for lifeblood core
+  - FIX: remove Forgotten Crossroads as a dependency for the OR element, instead add it as a regular connection for the grub itself.
+
 
 ### Validated
 
@@ -152,4 +144,16 @@
     - DDark
     - Grub #23
     - Mask Shard #10 (already done)
-    - Joni's Blessing </s>
+    - Joni's Blessing 
+- add claw as a dependency for fury of the fallen
+- Add Leg Eater as an element
+- Remove Claw dependency for HSeal #7 (Fog Canyon near Wraiths); add a connection with Fog Canyon
+- remove dash as a dependency for grub #6 above Cornifer (greenpath)
+- remove dash as a dependency for grub #7 (greenpath)
+- add DDive as a dependency for grub #23
+- remove OR element for grub #23, instead add a dependency on CDash (wings OR CDash connection is redundant) and a 'recommended' connection to lantern (see above)
+- add tram pass as a dependency for grub #42
+- add lifeblood core charm
+  - remove king's brand as a dependency for lifeblood heart
+  - add 14 lifeblood masks (15 with jony's blessing) as a dependency for lifeblood core
+</s>
