@@ -106,8 +106,6 @@
   - Abyss (?)
   - Infected Crossroads
 - add CDash + Tram pass as an alternative way of accessing royal waterways
-- add wings as a dependency for grub 4
-  - FIX: remove Forgotten Crossroads as a dependency for the OR element, instead add it as a regular connection for the grub itself.
 
 ### Validated
 
@@ -153,4 +151,5 @@
   - add 14 lifeblood masks (15 with jony's blessing) as a dependency for lifeblood core
 - dependency for whispering root (fungal wastes #1) should be and OR (isma's tear, shade dash)
 - add pogo as a dependency for grubs 9 and 10
+- add wings as a dependency for grub 4
 </s>
