@@ -2,10 +2,6 @@
 
 ## Fixes
 
-- change the dependency for grub #33 (queen's gardens) to CDash only (safe for maybe nail-bouncing)
-- remove pogo and CDash as a dependency for grub #26. Should be Wings OR Ismas.
-- remove nail bouncing, Wings and CDash as a dependency for Weaversong. The only movement required is Claw
-  - the current 'or' element that is connected with pogos, wings and CDash can be used for an element for weavers' secret seal of binding
 - add phase 4 Grimmchild with a connection to NKG
 - remove DDive as a dependency for Arcane Egg #3 and Voidheart (the floor to the Birthplace opens by itself)
 - add OR elements for certain quests and endings:
@@ -64,6 +60,7 @@
 - Remove CDash as a requirement for Queen's Gardens. Color the Wings connection the same as Pogo (it should be: Shade dash OR Ismas OR (Deepnest AND Lantern recommended AND (Pogo OR Wings)))
 - Add new OR element as a requirement for Deepnest access (in addition to Claw): Mantis Lords OR Nail-bouncing (because purple shrooms) OR Wings (because Fungal Core) OR Queen's Gardens
 - Remove Wings as a requirement for Eastern Fog Canyon
+- add element for weavers' secret seal of binding
 
 ## Propositions for consideration (from Tony)
 
@@ -93,9 +90,10 @@
 
 ## Waiting for validation
 
+- change the dependency for grub #33 (queen's gardens) to CDash only (safe for maybe nail-bouncing)
+- remove pogo and CDash as a dependency for grub #26. Should be Wings OR Ismas.
+- remove nail bouncing, Wings and CDash as a dependency for Weaversong. The only movement required is Claw
 - remove wings requirement for blue lake access from Forgotten Crossroads (in other words, remove wings as a dependency for Resting Grounds/Dream nail)
-- dependency for whispering root (fungal wastes #1) should be and OR (isma's tear, shade dash)
-  - FIX: Add Dreamnail as a requirement
 - add elements for access to the missing areas
   - King's Pass
   - Forgotten Crossroads
@@ -108,11 +106,8 @@
   - Abyss (?)
   - Infected Crossroads
 - add CDash + Tram pass as an alternative way of accessing royal waterways
-- add pogo as a dependency for grubs 9 <s>and 10</s>
-  - FIX: for grub 9, create an OR element: It should be pogo OR CDash (in addition to dash)
 - add wings as a dependency for grub 4
   - FIX: remove Forgotten Crossroads as a dependency for the OR element, instead add it as a regular connection for the grub itself.
-
 
 ### Validated
 
@@ -156,4 +151,6 @@
 - add lifeblood core charm
   - remove king's brand as a dependency for lifeblood heart
   - add 14 lifeblood masks (15 with jony's blessing) as a dependency for lifeblood core
+- dependency for whispering root (fungal wastes #1) should be and OR (isma's tear, shade dash)
+- add pogo as a dependency for grubs 9 and 10
 </s>
