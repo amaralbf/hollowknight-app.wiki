@@ -95,9 +95,8 @@
 - remove nail bouncing, Wings and CDash as a dependency for Weaversong. The only movement required is Claw
 - remove wings requirement for blue lake access from Forgotten Crossroads (in other words, remove wings as a dependency for Resting Grounds/Dream nail)
 - add elements for access to the missing areas
-  - King's Pass
   - Forgotten Crossroads
-  - Dirtmouth
+    - FIX: Add FC as the dependency for the OR element for Grub #5 (the same color as pogo, like it was done with Brooding Mawlek)
   - Fog Canyon proper
   - Fungal Wastes
   - Royal Waterways
@@ -152,4 +151,7 @@
 - dependency for whispering root (fungal wastes #1) should be and OR (isma's tear, shade dash)
 - add pogo as a dependency for grubs 9 and 10
 - add wings as a dependency for grub 4
+- add elements for access to the missing areas
+  - King's Pass
+  - Dirtmouth
 </s>
