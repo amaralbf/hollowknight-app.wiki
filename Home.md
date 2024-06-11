@@ -2,6 +2,15 @@
 
 ## Fixes
 
+- New location fixes
+  - Forgotten Crossroads
+    - FIX: Add Forgotten Crossroads as a dependency for the OR element for Grub #5 (the same color as pogo, like it was done with Brooding Mawlek)
+  - Fog Canyon proper (West)
+    - FIX: Add Dash OR Pogo as a dependency for Fog Canyon West (instead of Greenpath)
+    - FIX: Add West Canyon as a dependency for East Canyon along with Shade Dash
+    - FIX: Add West Canyon as a dependency for Queen's Gardens along with Isma's OR Shade Dash
+  - Royal Waterways
+    - FIX: Waterways should be a regular dependency for Isma's Grove Egg, connected directly to it as opposed to the OR element for it
 - add phase 4 Grimmchild with a connection to NKG
 - remove DDive as a dependency for Arcane Egg #3 and Voidheart (the floor to the Birthplace opens by itself)
 - add OR elements for certain quests and endings:
@@ -90,21 +99,9 @@
 
 ## Waiting for validation
 
-- change the dependency for grub #33 (queen's gardens) to CDash only (safe for maybe nail-bouncing)
-- remove pogo and CDash as a dependency for grub #26. Should be Wings OR Ismas.
-- remove nail bouncing, Wings and CDash as a dependency for Weaversong. The only movement required is Claw
 - remove wings requirement for blue lake access from Forgotten Crossroads (in other words, remove wings as a dependency for Resting Grounds/Dream nail)
 - add elements for access to the missing areas
-  - Forgotten Crossroads
-    - FIX: Add FC as the dependency for the OR element for Grub #5 (the same color as pogo, like it was done with Brooding Mawlek)
-  - Fog Canyon proper
-  - Fungal Wastes
-  - Royal Waterways
-  - Howling Cliffs
   - Resting Grounds (probably should split this one as lower and upper)
-  - Abyss (?)
-  - Infected Crossroads
-- add CDash + Tram pass as an alternative way of accessing royal waterways
 
 ### Validated
 
@@ -154,4 +151,13 @@
 - add elements for access to the missing areas
   - King's Pass
   - Dirtmouth
+  - Fungal Wastes
+  - Howling Cliffs
+  - Abyss (?)
+  - Infected Crossroads
+- change the dependency for grub #33 (queen's gardens) to CDash only (safe for maybe nail-bouncing)
+- remove pogo and CDash as a dependency for grub #26. Should be Wings OR Ismas.
+- remove nail bouncing, Wings and CDash as a dependency for Weaversong. The only movement required is Claw (wrong fix)
+- add CDash + Tram pass as an alternative way of accessing royal waterways
+
 </s>
