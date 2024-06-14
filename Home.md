@@ -11,6 +11,11 @@
     - FIX: Add West Canyon as a dependency for Queen's Gardens along with Isma's OR Shade Dash
   - Royal Waterways
     - FIX: Waterways should be a regular dependency for Isma's Grove Egg, connected directly to it as opposed to the OR element for it
+  - Resting Grounds
+    - Upper RG should have Crystal Peak as a dependency along with lantern
+    - Lower RG should have a dependency on (Dreamnail OR DDive), and everything in crypts should therefore depend on lower RG
+    - Lower RG should be a possible dependency for East City (it goes both ways: you can discover RG by entering from City, or you can discover East City by entering from RG)
+- Remove (Dreamnail OR Dive) as a dependency for Rescue Sly (lower RG already accounts for that since Crypts is a part of it)
 - add phase 4 Grimmchild with a connection to NKG
 - remove DDive as a dependency for Arcane Egg #3 and Voidheart (the floor to the Birthplace opens by itself)
 - add OR elements for certain quests and endings:
@@ -99,9 +104,6 @@
 
 ## Waiting for validation
 
-- remove wings requirement for blue lake access from Forgotten Crossroads (in other words, remove wings as a dependency for Resting Grounds/Dream nail)
-- add elements for access to the missing areas
-  - Resting Grounds (probably should split this one as lower and upper)
 
 ### Validated
 
